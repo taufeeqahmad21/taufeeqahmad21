@@ -33,7 +33,7 @@ object Taufeeq {
 
 <table>
   <tr>
-    <td width="50%"><a href="https://play.google.com/store/apps/details?id=com.watoolbox.app"><img src="assets/wa-toolbox.png" alt="WA Toolbox: Android messaging utility app, live on Google Play"></a></td>
+    <td width="50%"><a href="https://play.google.com/store/apps/details?id=com.watoolbox.app"><img src="assets/chat-toolbox.png" alt="Chat Toolbox (formerly WA Toolbox): every chat tool in one Android app, live on Google Play"></a></td>
     <td width="50%"><a href="https://kalyvor.com"><img src="assets/kalyvor.png" alt="Kalyvor: tools-first productivity platform with 156 online tools"></a></td>
   </tr>
   <tr>
