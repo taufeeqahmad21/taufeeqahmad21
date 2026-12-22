@@ -35,7 +35,7 @@ object Taufeeq {
 <table>
   <tr>
     <td width="50%"><a href="https://play.google.com/store/apps/details?id=com.passenger.mytaxi"><img src="assets/mtr-driver.png" alt="MTR Driver: driver app for taxi and medical-transport dispatch, 10K+ downloads"></a></td>
-    <td width="50%"><a href="https://play.google.com/store/apps/details?id=com.mtr.lostios"><img src="assets/taxi-booking.png" alt="Taxi Booking App: white-label customer app shipped for each taxi company"></a></td>
+    <td width="50%"><a href="https://play.google.com/store/apps/details?id=com.mtr.user"><img src="assets/taxi-booking.png" alt="Taxi Booking App: white-label customer app shipped for each taxi company"></a></td>
   </tr>
   <tr>
     <td width="50%"><a href="https://play.google.com/store/apps/details?id=com.mtr.smartpos"><img src="assets/smartpos.png" alt="SmartPOS: restaurant and retail staff app with table orders, split bills and barcode scanning"></a></td>
